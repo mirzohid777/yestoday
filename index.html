@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./mean.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div>
+        <div class="logo">Твоё образование</div>
+        <div class="subtitle">
+          Дополнительное образование и курсы обучения онлайн
+        </div>
+      </div>
+      <div class="header-buttons">
+        <button class="header-btn">Наш сайт</button>
+        <button class="header-btn">
+          Зарегистрироваться
+        </button>
+      </div>
+    </div>
+
+    <div class="main-container">
+      <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+      </div>
+
+      <div class="login-card" id="loginCard">
+        <h2 class="login-title">Личный кабинет</h2>
+
+        <div class="user-type-selector">
+          <button
+            class="user-type-btn active"
+            id="studentBtn"
+            onclick="selectUserType('student')"
+          >
+            Студент
+          </button>
+          <button
+            class="user-type-btn"
+            id="parentBtn"
+            onclick="selectUserType('parent')"
+          >
+            Родители
+          </button>
+        </div>
+
+        <form id="loginForm">
+          <div class="input-group">
+            <input
+              type="text"
+              class="input-field"
+              id="userId"
+              placeholder="Modme ID"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <input
+              type="password"
+              class="input-field"
+              id="password"
+              placeholder="Parol"
+              required
+            />
+          </div>
+
+          <button type="submit" class="login-btn">Входить</button>
+        </form>
+
+        <div class="loading" id="loading">
+          <div class="loading-spinner"></div>
+          <p>Проверяем данные...</p>
+        </div>
+
+        <div class="register-link">
+          У вас нет учетной записи?
+          <a href="file:///C:/Users/RM24/Desktop/olene%20school/contact.html">Зарегистрироваться</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="./mean.js"></script>
+  </body>
+</html>
